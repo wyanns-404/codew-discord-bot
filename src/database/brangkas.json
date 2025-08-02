@@ -1,0 +1,88 @@
+{
+  "brangkas": [
+    {
+      "nama": "Gang-1",
+      "items": [
+        {
+          "nama": "Daging",
+          "jumlah": 20
+        },
+        {
+          "nama": "Ikan",
+          "jumlah": 10
+        }
+      ]
+    },
+    {
+      "nama": "2",
+      "items": []
+    }
+  ],
+  "logs": [
+    {
+      "type": "deposit",
+      "brangkas": "Gang-1",
+      "items": [
+        {
+          "nama": "Daging",
+          "jumlah": 10
+        }
+      ],
+      "keterangan": "aaa",
+      "user": "wyanns",
+      "date": "2025-08-02T10:16:55.891Z"
+    },
+    {
+      "type": "deposit",
+      "brangkas": "Gang-1",
+      "items": [
+        {
+          "nama": "Ikan",
+          "jumlah": 10
+        }
+      ],
+      "keterangan": "aaa",
+      "user": "wyanns",
+      "date": "2025-08-02T11:21:44.815Z"
+    },
+    {
+      "type": "deposit",
+      "brangkas": "Gang-1",
+      "items": [
+        {
+          "nama": "ikan",
+          "jumlah": 1
+        }
+      ],
+      "keterangan": "Tidak ada keterangan",
+      "user": "wyanns",
+      "date": "2025-08-02T11:22:01.708Z"
+    },
+    {
+      "type": "withdraw",
+      "brangkas": "Gang-1",
+      "items": [
+        {
+          "nama": "dagin",
+          "jumlah": 10
+        }
+      ],
+      "keterangan": "Tidak ada keterangan",
+      "user": "wyanns",
+      "date": "2025-08-02T11:24:24.216Z"
+    },
+    {
+      "type": "withdraw",
+      "brangkas": "Gang-1",
+      "items": [
+        {
+          "nama": "daging",
+          "jumlah": 10
+        }
+      ],
+      "keterangan": "Tidak ada keterangan",
+      "user": "wyanns",
+      "date": "2025-08-02T11:24:55.713Z"
+    }
+  ]
+}
